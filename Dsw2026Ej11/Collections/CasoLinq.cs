@@ -47,6 +47,6 @@ public class CasoLinq
         return _libros.Where(l => l.Precio > promedio);
     }
 
-    public IEnumerable<Libro> getLivrosOrdenados() => _libros.OrderByDescending(l => l.Titulo);
+    public IEnumerable<Libro> getLibrosOrdenados() => _libros.OrderByDescending(l => l.Titulo);
 
 }
